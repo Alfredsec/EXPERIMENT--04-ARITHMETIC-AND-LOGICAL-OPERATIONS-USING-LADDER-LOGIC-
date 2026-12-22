@@ -1,8 +1,8 @@
 # EXPERIMENT--04-ARITHMETIC-AND-LOGICAL-OPERATIONS-USING-LADDER-LOGIC
-#  NAME: SANJAY M
-# REGISTER NUMBER: 212222110038
+#  NAME: Alfred A B
+# REGISTER NUMBER: 212222110002
 # DEPARTMENT: CSE (IOT)
-# YEAR:  IV
+
 ## Aim:
 To understand and implement various arithmetic and logical operations in Programmable Logic Controller (PLC) ladder logic.
 
